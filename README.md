@@ -1,44 +1,34 @@
+
 # SATYEAH.
 
-AI/ML student exploring the intersection of intelligent systems, software engineering and human experience.
+Designer & Developer  
+B.Tech — Artificial Intelligence and Machine Learning
 
-[LinkedIn](https://www.linkedin.com/in/daddysatyeah) · [Credly](https://www.credly.com/users/daddysatyeah)
-
----
-
-## Selected projects
-
-### 01 — EYECON.
-*One world. Infinite perspectives.*
-
-An interactive educational vision simulator with 42 human and animal perspectives, image-based simulations and spatial audio. Built with React, TypeScript and WebGL. Scientific approximations, not diagnostic tools.
-
-[Live experience](https://daddysatyeah.github.io/eyecon/) · [Source & documentation](https://github.com/daddysatyeah/eyecon)
-
-### 02 — Catch.
-*Copy anything. Forget nothing.*
-
-A local-first personal knowledge inbox combining OCR, semantic retrieval and intelligent organization. Designed around privacy and offline workflows.
-
-[Live demo](https://daddysatyeah.github.io/catch/) · [Source & documentation](https://github.com/daddysatyeah/catch)
-
-### 03 — SystemLab
-*Understand infrastructure by experimenting with it.*
-
-An interactive cloud infrastructure simulator powered by a deterministic discrete-event simulation engine.
-
-[Live demo](https://daddysatyeah.github.io/systemlab/) · [Source & documentation](https://github.com/daddysatyeah/systemlab)
+[Portfolio](https://daddysatyeah.pages.dev) · [LinkedIn](https://www.linkedin.com/in/daddysatyeah) · [Credly](https://www.credly.com/users/daddysatyeah)
 
 ---
 
-## Areas of interest
+## Selected Projects
 
-Machine learning · Semantic search · Cloud architecture · Interactive simulation · Human-centered design
+### EYECON.
+Interactive vision and sensory simulator featuring 42 visual perspectives.
 
-**Project technologies:** TypeScript, React, WebGL, Vite, Electron, IndexedDB and GitHub Actions.
+[Live Experience](https://daddysatyeah.github.io/eyecon/) · [Source Code](https://github.com/daddysatyeah/eyecon)
 
-## How I build
+### Catch.
+A local-first personal knowledge inbox.
 
-I focus on product concepts, creative direction, experimentation and AI-assisted development. My projects include documentation, testing evidence and known limitations in their respective repositories.
+[Live Demo](https://daddysatyeah.github.io/catch/) · [Source Code](https://github.com/daddysatyeah/catch)
 
-Currently learning and building.
+### SystemLab
+An interactive cloud infrastructure simulator.
+
+[Live Demo](https://daddysatyeah.github.io/systemlab/) · [Source Code](https://github.com/daddysatyeah/systemlab)
+
+---
+
+## Currently Learning
+
+Python · Software Engineering
+
+My projects combine product design, creative direction and AI-assisted development.
