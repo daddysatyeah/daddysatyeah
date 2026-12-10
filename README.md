@@ -10,6 +10,11 @@ B.Tech — Artificial Intelligence and Machine Learning
 
 ## Selected Projects
 
+### FINN
+AI-assisted campus lost-and-found application built for PromptWars × Narayana. Includes item reporting, photo-based discovery tools, private claims and mutual handover confirmation. A possible match is a suggestion, not proof of ownership.
+
+[Live Demo](https://finn-necn.onrender.com) · [Source Code](https://github.com/daddysatyeah/FINN-NECN)
+
 ### EYECON.
 Interactive vision and sensory simulator featuring 42 visual perspectives.
 
