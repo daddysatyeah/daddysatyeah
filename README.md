@@ -17,5 +17,12 @@
 | [Catch.](https://github.com/daddysatyeah/catch) | A local-first library for notes, screenshots, links and files. |
 | [SystemLab](https://github.com/daddysatyeah/systemlab) | Build cloud architectures and simulate traffic, latency and failures. |
 
-I'm Satya Swaroop, a B.Tech AI & ML student at Narayana Engineering College (2029). I work on design and web development, and keep my [Python practice](https://github.com/daddysatyeah/learning-in-public) separate from my projects.
+<details>
+<summary>About me</summary>
+
+I'm Satya Swaroop, a B.Tech AI & ML student at Narayana Engineering College (2029). I work on design and web development.
+
+[Python practice](https://github.com/daddysatyeah/learning-in-public)
+
+</details>
 
