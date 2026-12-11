@@ -1,6 +1,6 @@
 <div align="center">
 
-![SATYEAH — Designer & Developer](assets/macos-profile.svg)
+![SATYEAH — Designer & Developer](assets/macos-motion.svg)
 
 <details>
 <summary>SATYEAH · About me</summary>
