@@ -1,25 +1,24 @@
 <div align="center">
 
-[![SATYEAH — Nalabai Satya Swaroop](assets/hero.svg)](https://satyeah.pages.dev/)
+![SATYEAH — Designer & Developer](assets/macos-profile.svg)
 
-[Work](https://satyeah.pages.dev/#work) · [About](https://satyeah.pages.dev/about) · [Contact](https://satyeah.pages.dev/#contact)
+<details>
+<summary>SATYEAH · About me</summary>
 
-[![Content Creator, Designer, Developer and Founder of Real Comrades](assets/intro.svg)](https://satyeah.pages.dev/about)
+**Designer & Developer**
 
-![Selected Work](assets/work.svg)
+Nalabai Satya Swaroop · Nellore, India
 
-[![EYECON. — Vision & Sensory Simulator](assets/eyecon.svg)](https://daddysatyeah.github.io/eyecon/)
+B.Tech · AI & ML · NECN 2029
 
-[![FINN — Campus Lost & Found](assets/finn.svg)](https://finn-necn.onrender.com/)
+Founder · Real Comrades
 
-[![Catch. — Personal Knowledge Management](assets/catch.svg)](https://daddysatyeah.github.io/catch/)
+</details>
 
-[![SystemLab — Cloud Infrastructure Simulator](assets/systemlab.svg)](https://daddysatyeah.github.io/systemlab/)
+[FINN](https://github.com/daddysatyeah/FINN-NECN) · [EYECON.](https://github.com/daddysatyeah/eyecon) · [Catch.](https://github.com/daddysatyeah/catch) · [SystemLab](https://github.com/daddysatyeah/systemlab)
 
-![Design, Development and Creative skills](assets/skills.svg)
+[Portfolio](https://satyeah.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/satyeah/) · [Instagram](https://www.instagram.com/daddysatyeah/) · [Credly](https://www.credly.com/users/daddysatyeah)
 
-[![Let's work together — Get in touch](assets/contact.svg)](https://satyeah.pages.dev/#contact)
-
-[Portfolio](https://satyeah.pages.dev/) · [Instagram](https://www.instagram.com/daddysatyeah/) · [LinkedIn](https://www.linkedin.com/in/satyeah/) · [Credly](https://www.credly.com/users/daddysatyeah)
+[Interactive profile source](docs/index.html)
 
 </div>
