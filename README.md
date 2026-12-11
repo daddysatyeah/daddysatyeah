@@ -2,23 +2,20 @@
 
 ![SATYEAH — Designer & Developer](assets/macos-motion.svg)
 
-<details>
-<summary>SATYEAH · About me</summary>
-
-**Designer & Developer**
-
-Nalabai Satya Swaroop · Nellore, India
-
-B.Tech · AI & ML · NECN 2029
-
-Founder · Real Comrades
-
-</details>
-
-[FINN](https://github.com/daddysatyeah/FINN-NECN) · [EYECON.](https://github.com/daddysatyeah/eyecon) · [Catch.](https://github.com/daddysatyeah/catch) · [SystemLab](https://github.com/daddysatyeah/systemlab)
-
-[Portfolio](https://satyeah.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/satyeah/) · [Instagram](https://www.instagram.com/daddysatyeah/) · [Credly](https://www.credly.com/users/daddysatyeah)
+[Portfolio](https://satyeah.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/satyeah/) · [Credly](https://www.credly.com/users/daddysatyeah) · [Instagram](https://www.instagram.com/daddysatyeah/)
 
 [Interactive profile source](docs/index.html)
 
 </div>
+
+## Selected work
+
+| Project | What it does |
+| --- | --- |
+| [FINN](https://github.com/daddysatyeah/FINN-NECN) | Campus lost-and-found with private ownership verification and recovery tracking. |
+| [EYECON.](https://github.com/daddysatyeah/eyecon) | Explore 42 visual perspectives through interactive image comparisons. |
+| [Catch.](https://github.com/daddysatyeah/catch) | A local-first library for notes, screenshots, links and files. |
+| [SystemLab](https://github.com/daddysatyeah/systemlab) | Build cloud architectures and simulate traffic, latency and failures. |
+
+I'm Satya Swaroop, a B.Tech AI & ML student at Narayana Engineering College (2029). I work on design and web development, and keep my [Python practice](https://github.com/daddysatyeah/learning-in-public) separate from my projects.
+
