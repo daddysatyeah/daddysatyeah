@@ -1,39 +1,25 @@
+<div align="center">
 
-# SATYEAH.
+[![SATYEAH — Nalabai Satya Swaroop](assets/hero.svg)](https://satyeah.pages.dev/)
 
-Designer & Developer  
-B.Tech — Artificial Intelligence and Machine Learning
+[Work](https://satyeah.pages.dev/#work) · [About](https://satyeah.pages.dev/about) · [Contact](https://satyeah.pages.dev/#contact)
 
-[Portfolio](https://daddysatyeah.pages.dev) · [LinkedIn](https://www.linkedin.com/in/daddysatyeah) · [Credly](https://www.credly.com/users/daddysatyeah)
+[![Content Creator, Designer, Developer and Founder of Real Comrades](assets/intro.svg)](https://satyeah.pages.dev/about)
 
----
+![Selected Work](assets/work.svg)
 
-## Selected Projects
+[![EYECON. — Vision & Sensory Simulator](assets/eyecon.svg)](https://daddysatyeah.github.io/eyecon/)
 
-### FINN
-AI-assisted campus lost-and-found application built for PromptWars × Narayana. Includes item reporting, photo-based discovery tools, private claims and mutual handover confirmation. A possible match is a suggestion, not proof of ownership.
+[![FINN — Campus Lost & Found](assets/finn.svg)](https://finn-necn.onrender.com/)
 
-[Live Demo](https://finn-necn.onrender.com) · [Source Code](https://github.com/daddysatyeah/FINN-NECN)
+[![Catch. — Personal Knowledge Management](assets/catch.svg)](https://daddysatyeah.github.io/catch/)
 
-### EYECON.
-Interactive vision and sensory simulator featuring 42 visual perspectives.
+[![SystemLab — Cloud Infrastructure Simulator](assets/systemlab.svg)](https://daddysatyeah.github.io/systemlab/)
 
-[Live Experience](https://daddysatyeah.github.io/eyecon/) · [Source Code](https://github.com/daddysatyeah/eyecon)
+![Design, Development and Creative skills](assets/skills.svg)
 
-### Catch.
-A local-first personal knowledge inbox.
+[![Let's work together — Get in touch](assets/contact.svg)](https://satyeah.pages.dev/#contact)
 
-[Live Demo](https://daddysatyeah.github.io/catch/) · [Source Code](https://github.com/daddysatyeah/catch)
+[Portfolio](https://satyeah.pages.dev/) · [Instagram](https://www.instagram.com/daddysatyeah/) · [LinkedIn](https://www.linkedin.com/in/satyeah/) · [Credly](https://www.credly.com/users/daddysatyeah)
 
-### SystemLab
-An interactive cloud infrastructure simulator.
-
-[Live Demo](https://daddysatyeah.github.io/systemlab/) · [Source Code](https://github.com/daddysatyeah/systemlab)
-
----
-
-## Currently Learning
-
-Python · Software Engineering
-
-My projects combine product design, creative direction and AI-assisted development.
+</div>
