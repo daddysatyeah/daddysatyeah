@@ -27,6 +27,8 @@
 
 </div>
 
+Nalabai Satya Swaroop (SATYEAH / DADDY SATYEAH) — content creator, designer, developer and founder of Real Comrades.
+
 ## Selected work
 
 | Project | What it does |
