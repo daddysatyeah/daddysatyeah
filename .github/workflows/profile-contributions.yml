@@ -1,0 +1,79 @@
+name: Refresh public contribution calendar
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 3 * * *'
+  push:
+    paths:
+      - '.github/workflows/profile-contributions.yml'
+permissions:
+  contents: write
+concurrency:
+  group: profile-contributions
+  cancel-in-progress: false
+jobs:
+  calendar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read public calendar and render blue heatmap
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import datetime as dt, json, os, pathlib, urllib.request
+          from xml.sax.saxutils import escape
+          query = 'query { user(login:"daddysatyeah") { contributionsCollection { contributionCalendar { totalContributions weeks { contributionDays { date contributionCount contributionLevel } } } } } }'
+          try:
+              req = urllib.request.Request('https://api.github.com/graphql', data=json.dumps({'query':query}).encode(), headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Content-Type':'application/json','User-Agent':'satyeah-profile'})
+              with urllib.request.urlopen(req,timeout=25) as res:
+                  calendar=json.load(res)['data']['user']['contributionsCollection']['contributionCalendar']
+              levels={'NONE':0,'FIRST_QUARTILE':1,'SECOND_QUARTILE':2,'THIRD_QUARTILE':3,'FOURTH_QUARTILE':4}
+              days=[(d['date'],int(d['contributionCount']),levels[d['contributionLevel']]) for w in calendar['weeks'] for d in w['contributionDays']]
+          except Exception:
+              req=urllib.request.Request('https://github-contributions-api.jogruber.de/v4/daddysatyeah?y=last',headers={'User-Agent':'satyeah-profile'})
+              with urllib.request.urlopen(req,timeout=25) as res:
+                  data=json.load(res)
+              days=[(d['date'],int(d['count']),int(d['level'])) for d in data['contributions']]
+          if not days: raise RuntimeError('No contribution data; preserve last good calendar')
+          days.sort()
+          start=dt.date.fromisoformat(days[0][0])
+          start-=dt.timedelta(days=(start.weekday()+1)%7)
+          end=dt.date.fromisoformat(days[-1][0])
+          weeks=(end-start).days//7+1
+          palette=['#e9edf2','#c2d8f0','#8fb6e5','#538fd5','#2467b4']
+          width=524
+          pitch=min(9.1,490/weeks)
+          out=['<svg xmlns="http://www.w3.org/2000/svg" width="524" height="132" viewBox="0 0 524 132" role="img">','<title>Public GitHub contribution calendar</title>','<rect width="524" height="132" rx="9" fill="#fcfcfd"/>']
+          month=None
+          for date,count,level in days:
+              day=dt.date.fromisoformat(date)
+              offset=(day-start).days
+              col,row=divmod(offset,7)
+              x=17+col*pitch
+              y=24+row*10
+              if day.month!=month and row<=6:
+                  month=day.month
+                  out.append(f'<text x="{x:.2f}" y="15" font-size="9" fill="#77808b" font-family="Arial">{day.strftime("%b")}</text>')
+              out.append(f'<rect x="{x:.2f}" y="{y}" width="{pitch-1.3:.2f}" height="8.4" rx="1.5" fill="{palette[max(0,min(4,level))]}"><title>{escape(date)}: {count} contributions</title></rect>')
+          total=sum(d[1] for d in days)
+          out.append(f'<text x="17" y="112" font-family="Arial" font-size="11" fill="#526987">{total} public contributions</text>')
+          out.append('<text x="414" y="112" font-size="9" font-family="Arial" fill="#77808b">Less</text>')
+          for i,c in enumerate(palette):
+              out.append(f'<rect x="{440+i*10}" y="104" width="8" height="8" rx="1" fill="{c}"/>')
+          out.append('<text x="493" y="112" font-size="9" font-family="Arial" fill="#77808b">More</text></svg>')
+          path=pathlib.Path('assets/profile/contributions.svg')
+          path.write_text(''.join(out))
+          readme=pathlib.Path('README.md')
+          old=readme.read_text()
+          new=old.replace('https://ghchart.rshah.org/397fc5/daddysatyeah','assets/profile/contributions.svg')
+          if new!=old: readme.write_text(new)
+          PY
+      - name: Save only changed public calendar
+        run: |
+          git add assets/profile/contributions.svg README.md
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh public contribution calendar"
+          git push
