@@ -31,7 +31,7 @@ Founder · Real Comrades
 </tr>
 <tr>
 <td colspan="2" align="center">
-<table><tr><td width="58%" valign="top" align="center"><a href="https://github.com/daddysatyeah#js-contribution-activity"><img src="assets/profile/activity-header.svg" alt="Activity Monitor" width="100%"></a><br><a href="https://github.com/daddysatyeah#js-contribution-activity"><img src="https://ghchart.rshah.org/397fc5/daddysatyeah" alt="GitHub contribution calendar" width="100%"></a></td><td width="42%" valign="top" align="center"><a href="https://www.credly.com/users/daddysatyeah"><img src="assets/profile/achievements.svg" alt="Achievements — Credly credentials" width="100%"></a></td></tr></table>
+<table><tr><td width="58%" valign="top" align="center"><a href="https://github.com/daddysatyeah#js-contribution-activity"><img src="assets/profile/activity-header.svg" alt="Activity Monitor" width="100%"></a><br><a href="https://github.com/daddysatyeah#js-contribution-activity"><img src="assets/profile/contributions.svg" alt="GitHub contribution calendar" width="100%"></a></td><td width="42%" valign="top" align="center"><a href="https://www.credly.com/users/daddysatyeah"><img src="assets/profile/achievements.svg" alt="Achievements — Credly credentials" width="100%"></a></td></tr></table>
 </td>
 </tr>
 </table>
