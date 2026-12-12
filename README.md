@@ -1,7 +1,7 @@
 <div align="center">
 
 <details>
-<summary><kbd>&nbsp; ● &nbsp; SATYEAH &nbsp; ▾ &nbsp;</kbd></summary>
+<summary><img src="assets/profile/island.svg" alt="SATYEAH — click to expand" width="180" height="44"></summary>
 
 **Designer & Developer**
 
@@ -31,7 +31,7 @@ Founder · Real Comrades
 </tr>
 <tr>
 <td colspan="2" align="center">
-<a href="https://github.com/daddysatyeah#js-contribution-activity"><img src="assets/profile/activity.svg" alt="Activity Monitor — GitHub contributions" width="55%"></a><a href="https://www.credly.com/users/daddysatyeah"><img src="assets/profile/achievements.svg" alt="Achievements — Credly credentials" width="39%"></a>
+<table><tr><td width="58%" valign="top" align="center"><a href="https://github.com/daddysatyeah#js-contribution-activity"><img src="assets/profile/activity-header.svg" alt="Activity Monitor" width="100%"></a><br><a href="https://github.com/daddysatyeah#js-contribution-activity"><img src="https://ghchart.rshah.org/397fc5/daddysatyeah" alt="GitHub contribution calendar" width="100%"></a></td><td width="42%" valign="top" align="center"><a href="https://www.credly.com/users/daddysatyeah"><img src="assets/profile/achievements.svg" alt="Achievements — Credly credentials" width="100%"></a></td></tr></table>
 </td>
 </tr>
 </table>
