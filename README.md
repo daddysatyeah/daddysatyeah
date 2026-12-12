@@ -1,21 +1,6 @@
 <div align="center">
 
-<details>
-<summary><img src="assets/profile/island.svg" alt="SATYEAH — click to expand" width="180" height="44"></summary>
-
-**Designer & Developer**
-
-Nalabai Satya Swaroop · Nellore, India
-
-B.Tech · AI & ML · Narayana Engineering College · 2029
-
-Founder · Real Comrades
-
-[Python practice](https://github.com/daddysatyeah/learning-in-public)
-
-</details>
-
-<a href="https://satyeah.pages.dev/"><img src="assets/profile/hero.svg" alt="SATYEAH portrait — open portfolio" width="100%"></a>
+<a href="https://satyeah.pages.dev/"><img src="assets/profile/hero-motion.svg" alt="SATYEAH — animated identity and portrait" width="100%"></a>
 
 <table>
 <tr>
